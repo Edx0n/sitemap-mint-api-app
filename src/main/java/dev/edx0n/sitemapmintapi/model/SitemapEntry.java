@@ -1,0 +1,1 @@
+package dev.edx0n.sitemapmintapi.model; public record SitemapEntry(String id, String loc, double priority, String lastmod, String changefreq) {}

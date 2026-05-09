@@ -1,0 +1,1 @@
+package dev.edx0n.sitemapmintapi.dto; import jakarta.validation.constraints.*; public record SitemapRequest(@NotBlank String loc, @DecimalMin("0.0") @DecimalMax("1.0") double priority, @NotBlank String lastmod, @NotBlank String changefreq) {}
